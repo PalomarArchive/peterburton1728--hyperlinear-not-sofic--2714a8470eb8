@@ -1,0 +1,40 @@
+A countable group that is hyperlinear and not sofic
+Copyright 2026 Peter Burton
+
+The Lean sources and build/verification materials contributed by this project
+are licensed under the Apache License, Version 2.0 (LICENSE).
+The mathematical development, the formalization and the accompanying note were
+prepared with material AI assistance (Claude Fable 5.2, Anthropic) under Peter
+Burton's direction; see formalization.yaml.
+
+This package contains modified files from two other projects, both licensed
+under the Apache License, Version 2.0. Their results are not credited to this
+project.
+
+1. openai/ten-proofs, commit 94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6
+   (https://github.com/openai/ten-proofs), file NonSoficGroup.lean, by OpenAI.
+   NonSoficSlice/Part1.lean and NonSoficSlice/Part2.lean are a slice of 434
+   declarations of that file, with five patches for Lean 4.35.0, converted to
+   Lean's module system and cut into two files.
+
+2. SauersML/group-approximation, commit b4cbab68177c23556f0db49f8a45a431729f6e23
+   (https://github.com/SauersML/group-approximation).
+   Copyright (c) 2026 The group-approximation authors. All rights reserved.
+   Released under Apache 2.0 license as described in the file LICENSE.
+   The 120 files of GroupApproximation/ are files of that repository, converted
+   to Lean's module system with compatibility edits for Lean 4.35.0. The shared
+   block of definitions in Challenge.lean and Solution.lean is taken from its
+   Palomar/Pestov91Challenge.lean, with rewritten docstrings, and ModelTests.lean
+   is adapted from its Palomar/Pestov91ModelTests.lean and
+   Palomar/Pestov91Solution.lean.
+
+Every modified file carries a notice of its origin. provenance/ gives the
+SHA-256 of each upstream file at the pinned commit, the unified diff to the
+file of this package, and the tools that regenerate the slice.
+
+check_package.py is taken from the author's repository
+peterburton1728/bernoulli-iso-1 (Apache-2.0), with the name of the compared
+theorem changed.
+
+The accompanying note hyperlinear-not-sofic.pdf at the repository root is a
+separate writing artifact. This notice does not assign a new license to it.

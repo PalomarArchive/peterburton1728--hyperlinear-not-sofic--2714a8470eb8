@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this version of the formal proof/software release when using
+  its Lean certificate.
+type: software
+title: "A countable group that is hyperlinear and not sofic: Lean certificate"
+version: 0.1.0
+authors:
+  - family-names: Burton
+    given-names: Peter
+    email: peterburton1728@gmail.com
+license: Apache-2.0
+abstract: >-
+  Lean certificate that there is a countable group which is hyperlinear and
+  not sofic, answering in the negative Open question 3.4 of Pestov's guide to
+  hyperlinear and sofic groups. The proof reuses Lean developments of OpenAI
+  (Kun's theorem on sofic approximations of Kazhdan groups) and of the
+  group-approximation project (the theorem of Ershov and Jaikin-Zapirain).

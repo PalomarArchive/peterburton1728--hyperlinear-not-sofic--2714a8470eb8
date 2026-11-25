@@ -1,0 +1,103 @@
+{
+ "checked_at": "2026-11-25T08:35:32+00:00",
+ "scope": "Local macOS arm64 verification; no Linux sandbox and no hosted Palomar run.",
+ "status": "local-checks-passed",
+ "machine": "Darwin 27.2.0 arm64",
+ "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+ "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+ "theorem": "HyperlinearNotSofic.exists_countable_hyperlinear_not_sofic",
+ "lean_source_files": 172,
+ "lean_sources_digest": {
+  "algorithm": "sha256 of the JSON object {path: sha256} with sorted keys",
+  "value": "dbe20640fe4f3a38300856759679d3abfba8e51cfc7ec69ebc15afc88dd21859"
+ },
+ "challenge_sha256": "047f5ce930531fd8d6f898fd42ee304b4bedb001c0f041ba7bfb6ea3cff1b0df",
+ "solution_sha256": "4a95e900dc6c3f590d8d8b356825dd16963c8af6bc0e6186f9862b0ac2b8672e",
+ "comparator_json_sha256": "2648776838f6f9d897091743e67ab05772228c9a27992657e4b34cc9bc2c1d2f",
+ "checks": {
+  "fresh build: lake build Solution Audit ModelTests Challenge": {
+   "exit_code": 0,
+   "result": "passed",
+   "started": "2026-11-25T01:19:26-0700",
+   "ended": "2026-11-25T01:30:14-0700",
+   "jobs": 4022,
+   "modules_of_this_package_built": 172,
+   "failed": 0,
+   "note": "The build directory of the package was removed before the run; Mathlib and its dependencies were already built.",
+   "log": "build.log"
+  },
+  "axiom_audits": {
+   "result": "only permitted standard axioms",
+   "axioms_found": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "declarations_printed": 37,
+   "declarations": [
+    "GroupApproximation.Pestov91.hasKazhdanPropertyT_of_surjective",
+    "HNS.Stage.false",
+    "HNS.avg_normSq_le",
+    "HNS.cosetRep_dist_central",
+    "HNS.cosetRep_dist_far",
+    "HNS.cosetRep_mem_unitaryGroup",
+    "HNS.cosetRep_mul",
+    "HNS.gamma_fg",
+    "HNS.gamma_hasT",
+    "HNS.gamma_infinite",
+    "HNS.gamma_kazhdanPair",
+    "HNS.not_sofic_of_actors",
+    "HNS.sofic_of_models",
+    "HNS.two_sub_le_avg",
+    "HNS.wit_countable",
+    "HNS.wit_hyperlinear_models",
+    "HNS.wit_not_sofic",
+    "HNS.wit_not_sofic_models",
+    "HyperlinearNotSofic.ModelTests.exists_countable_pestovHyperlinear_not_pestovSofic",
+    "HyperlinearNotSofic.ModelTests.isHyperlinearGroup_of_isSoficGroup",
+    "HyperlinearNotSofic.ModelTests.isPestovHyperlinear_of_isHyperlinearGroup",
+    "HyperlinearNotSofic.ModelTests.isSoficGroup_iff_isPestovSofic",
+    "HyperlinearNotSofic.ModelTests.test_hyperlinearSeparation_is_not_vacuous",
+    "HyperlinearNotSofic.ModelTests.test_hyperlinear_identity_clause_is_implied",
+    "HyperlinearNotSofic.ModelTests.test_identity_clause_is_implied",
+    "HyperlinearNotSofic.ModelTests.test_infinite_of_not_isSoficGroup",
+    "HyperlinearNotSofic.ModelTests.test_int_countable_hyperlinear_sofic",
+    "HyperlinearNotSofic.ModelTests.test_isHyperlinearGroup_int",
+    "HyperlinearNotSofic.ModelTests.test_isHyperlinearGroup_model_injOn",
+    "HyperlinearNotSofic.ModelTests.test_isHyperlinearGroup_of_finite",
+    "HyperlinearNotSofic.ModelTests.test_isSoficGroup_int",
+    "HyperlinearNotSofic.ModelTests.test_isSoficGroup_model_injOn",
+    "HyperlinearNotSofic.ModelTests.test_isSoficGroup_of_finite",
+    "HyperlinearNotSofic.ModelTests.test_soficSeparation_is_not_vacuous",
+    "HyperlinearNotSofic.exists_countable_hyperlinear_not_sofic",
+    "SoficGroups.KunSourceUnconditionalFullDecomposition.exists_source_full_finpartition_sequence_of_kazhdan",
+    "SoficGroups.KunUniformCompletedRootRadiusImprovement.exists_uniform_radius_hasAlmostCentralizerImprovement"
+   ]
+  },
+  "python3 check_package.py .": {
+   "exit_code": 0,
+   "errors": [],
+   "lean_source_count": 172,
+   "largest_lean_file_lines": 5589,
+   "challenge_deliberate_sorry_count": 1,
+   "log": "check_package.json"
+  },
+  "lake comparator --config comparator.json --inadvisably-no-sandbox": {
+   "exit_code": 0,
+   "result": "Your solution is okay!",
+   "statement_comparison": "passed",
+   "Lean_default_kernel": "accepted",
+   "NanoDa": "accepted",
+   "protected_sandbox": false,
+   "started": "2026-11-25T01:30:40-0700",
+   "ended": "2026-11-25T01:35:15-0700",
+   "log": "comparator.log"
+  }
+ },
+ "not_checked": [
+  "Linux sandbox (bwrap)",
+  "hosted Palomar preflight",
+  "con-ron and the other optional checkers",
+  "any review by a human"
+ ]
+}
